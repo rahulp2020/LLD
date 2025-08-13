@@ -1,0 +1,2 @@
+class TokenBucketException(Exception):
+    pass

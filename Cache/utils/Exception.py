@@ -1,0 +1,2 @@
+class LockNotAcquire(Exception):
+    pass
